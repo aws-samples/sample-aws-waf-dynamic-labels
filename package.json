@@ -1,0 +1,25 @@
+{
+  "name": "waf-dynamic-labels-demo",
+  "version": "1.0.0",
+  "description": "CDK demo for AWS WAF dynamic label interpolation blog post",
+  "bin": {
+    "app": "bin/app.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "cdk": "cdk",
+    "deploy": "cdk deploy --require-approval broadening",
+    "destroy": "cdk destroy"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.170.0",
+    "cdk-nag": "^2.37.55",
+    "constructs": "^10.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "aws-cdk": "^2.170.0",
+    "esbuild": "^0.24.0",
+    "typescript": "~5.6.0"
+  }
+}
